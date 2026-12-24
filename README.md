@@ -1,28 +1,9 @@
+# <p align="center">Hi there, I'm Suriya Prakash V M 👋</p>
 
-
-<!--
-**SuriyaPrakash-2006/SuriyaPrakash-2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<!-- Animated Gradient Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff007f,50:7928ca,100:00d4ff&height=200&section=header&text=Suriya%20Prakash%20V%20M&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=B.Tech%20IT%20%7C%20AWS%20Solutions%20Architect%20%7C%20Python%20%26%20Linux%20Enthusiast&descAlignY=58&descSize=16"/>
-
-<!-- Typing SVG Subtitle -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF2E93&center=true&vCenter=true&width=650&lines=Building+full-stack+apps+%26+interactive+3D+web+experiences;Certified+AWS+Solutions+Architect+%26+HCL+Python+Developer;Networking+Diploma+%E2%9E%94+B.Tech+IT+%40+KEC;Turning+hardware+%26+software+ideas+into+clean+code" alt="Typing SVG" />
+  <b>B.Tech IT @ Kongu Engineering College | Diploma in Networking | AWS Solutions Architect & HCL Python Certified</b>
 </p>
 
-<!-- Social & Contact Badges -->
 <p align="center">
   <a href="https://github.com/SuriyaPrakash-2006"><img src="https://img.shields.io/badge/GitHub-SuriyaPrakash--2006-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="mailto:suriyathegreat10@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-FF007F?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -33,14 +14,57 @@ Here are some ideas to get you started:
 
 ### ✨ About Me
 
-```yaml
-name: Suriya Prakash V M
-education: B.Tech in Information Technology @ Kongu Engineering College (Erode)
-background: Diploma in Communication & Computer Networking
-os: Ubuntu Linux (Intel Core i5)
-certifications:
-  - AWS Solutions Architect (Global)
-  - HCL Python (Global)
-  - Google Cloud Arcade Facilitator Program (2026)
-currently_building: 3D interactive web portfolio with 60-FPS scroll animations
-interests: [Cloud Architecture, Computer Vision, Full-Stack Dev, Electronics & IoT]
+* 🎓 Pursuing **B.Tech in Information Technology** @ **Kongu Engineering College** (Erode)
+* 🌐 Previously completed a **Diploma in Communication & Computer Networking**
+* 💻 Daily driver: **Ubuntu Linux** (Intel Core i5)
+* 🚀 Currently building a **3D interactive web portfolio** with 60-FPS scroll animations
+* ⚡ Interests: Cloud Architecture, Computer Vision, Full-Stack Dev, Electronics & IoT
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <br/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900"/>
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ubuntu%20Linux-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white"/>
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Link |
+| :--- | :--- | :---: |
+| **HandGesture_PPT_SW** | Control presentation slides hands-free using real-time hand gesture recognition. | [View Repo](https://github.com/SuriyaPrakash-2006/HandGesture_PPT_SW) |
+| **civic-issue-report-system** | A system designed to report, track, and manage local civic issues efficiently. | [View Repo](https://github.com/SuriyaPrakash-2006/civic-issue-report-system) |
+| **Quick-Link-Mobile** | Mobile-focused quick link utility for fast access and sharing. | [View Repo](https://github.com/SuriyaPrakash-2006/Quick-Link-Mobile) |
+| **Java_Wallet_project** | Digital wallet application built in Java to handle transactions and balances. | [View Repo](https://github.com/SuriyaPrakash-2006/Java_Wallet_project) |
+| **BLDC-MOTOR-FAULT-DETECTION** | Hardware/software diagnostics project for detecting faults in BLDC motors. | [View Repo](https://github.com/SuriyaPrakash-2006/BLDC-MOTOR-FAULT-DETECTION) |
+
+---
+
+### 🏆 Certifications & Achievements
+
+* ☁️ **AWS Solutions Architect** — Global Certification
+* 🐍 **HCL Python** — Global Certification
+* 🎮 **Google Cloud Arcade Facilitator 2026** — Completed 7 Arcade games & 20 skill badges (Milestone 1+)
+* 🏅 Registered & active participant in **TCS CodeVita Season 13** and **QuizOff 2026**
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SuriyaPrakash-2006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff007f&icon_color=00d4ff" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SuriyaPrakash-2006&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff007f" />
+</p>
