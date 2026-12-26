@@ -1,9 +1,7 @@
 <h1 align="center">Hi 👋, I'm Suriya Prakash V M</h1>
 <h3 align="center">IT Engineering Student | Building Interactive Web, AI & Cloud Projects</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=suriyaprakash-2006&label=Profile%20views&color=0e75b6&style=flat" alt="suriyaprakash-2006" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=suriyaprakash-2006" alt="suriyaprakash-2006" /></a> </p>
 
 - 🔭 I’m currently working on [Interactive 3D Developer Portfolio](https://suriyaprakash-2006.github.io/Interactive-3D-Developer-Portfolio/)
 
