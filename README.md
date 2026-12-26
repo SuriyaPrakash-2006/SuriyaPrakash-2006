@@ -1,70 +1,33 @@
-# <p align="center">Hi there, I'm Suriya Prakash V M 👋</p>
+<h1 align="center">Hi 👋, I'm Suriya Prakash V M</h1>
+<h3 align="center">IT Engineering Student | Building Interactive Web, AI & Cloud Projects</h3>
 
-<p align="center">
-  <b>B.Tech IT @ Kongu Engineering College | Diploma in Networking | AWS Solutions Architect & HCL Python Certified</b>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=suriyaprakash-2006&label=Profile%20views&color=0e75b6&style=flat" alt="suriyaprakash-2006" /> </p>
+
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=suriyaprakash-2006" alt="suriyaprakash-2006" /></a> </p>
+
+- 🔭 I’m currently working on [Interactive 3D Developer Portfolio](https://suriyaprakash-2006.github.io/Interactive-3D-Developer-Portfolio/)
+
+- 🌱 I’m currently learning **Cloud & DevOps**
+
+- 👨‍💻 All of my projects are available at [https://github.com/SuriyaPrakash-2006](https://github.com/SuriyaPrakash-2006)
+
+- 📫 How to reach me **vmsuriyaprakash2022@gmail.com**
+
+- 📄 Know about my experiences [Resume](https://drive.google.com/file/d/1sJW62zWSLdLj2SK0q__ARvb_xytpw6Yk/view?usp=sharing)
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://www.linkedin.com/in/vm-suriya-prakash/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+<a href="https://instagram.com/swag__boy_suriya" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
+<a href="https://www.hackerrank.com/profile/vmsuriyaprakash1" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" height="30" width="40" /></a>
+<a href="https://leetcode.com/u/ps1ddeeipr/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="30" width="40" /></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/SuriyaPrakash-2006"><img src="https://img.shields.io/badge/GitHub-SuriyaPrakash--2006-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="mailto:suriyathegreat10@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-FF007F?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=SuriyaPrakash-2006&style=for-the-badge&color=7928CA&label=PROFILE+VIEWS" alt="Profile Views"/>
-</p>
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
 
----
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=suriyaprakash-2006&show_icons=true&locale=en&layout=compact" alt="suriyaprakash-2006" /></p>
 
-### ✨ About Me
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=suriyaprakash-2006&show_icons=true&locale=en" alt="suriyaprakash-2006" /></p>
 
-* 🎓 Pursuing **B.Tech in Information Technology** @ **Kongu Engineering College** (Erode)
-* 🌐 Previously completed a **Diploma in Communication & Computer Networking**
-* 💻 Daily driver: **Ubuntu Linux** (Intel Core i5)
-* 🚀 Currently building a **3D interactive web portfolio** with 60-FPS scroll animations
-* ⚡ Interests: Cloud Architecture, Computer Vision, Full-Stack Dev, Electronics & IoT
-
----
-
-### 🛠️ Tech Stack & Tools
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <br/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900"/>
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ubuntu%20Linux-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white"/>
-</p>
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Link |
-| :--- | :--- | :---: |
-| **HandGesture_PPT_SW** | Control presentation slides hands-free using real-time hand gesture recognition. | [View Repo](https://github.com/SuriyaPrakash-2006/HandGesture_PPT_SW) |
-| **civic-issue-report-system** | A system designed to report, track, and manage local civic issues efficiently. | [View Repo](https://github.com/SuriyaPrakash-2006/civic-issue-report-system) |
-| **Quick-Link-Mobile** | Mobile-focused quick link utility for fast access and sharing. | [View Repo](https://github.com/SuriyaPrakash-2006/Quick-Link-Mobile) |
-| **Java_Wallet_project** | Digital wallet application built in Java to handle transactions and balances. | [View Repo](https://github.com/SuriyaPrakash-2006/Java_Wallet_project) |
-| **BLDC-MOTOR-FAULT-DETECTION** | Hardware/software diagnostics project for detecting faults in BLDC motors. | [View Repo](https://github.com/SuriyaPrakash-2006/BLDC-MOTOR-FAULT-DETECTION) |
-
----
-
-### 🏆 Certifications & Achievements
-
-* ☁️ **AWS Solutions Architect** — Global Certification
-* 🐍 **HCL Python** — Global Certification
-* 🎮 **Google Cloud Arcade Facilitator 2026** — Completed 7 Arcade games & 20 skill badges (Milestone 1+)
-* 🏅 Registered & active participant in **TCS CodeVita Season 13** and **QuizOff 2026**
-
----
-
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SuriyaPrakash-2006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff007f&icon_color=00d4ff" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SuriyaPrakash-2006&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff007f" />
-</p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=suriyaprakash-2006&" alt="suriyaprakash-2006" /></p>
